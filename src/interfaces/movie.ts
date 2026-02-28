@@ -1,10 +1,9 @@
 export interface IMovie {
     id: number;
-    title: string;
+    src: string;
+    name: string;
+    desc: string;
+    rating: string;
+    link: string;
     category: string;
-    year: number;
-    rating: number;
-    poster: string;
-    coverImage: string;
-    description: string;
 }
