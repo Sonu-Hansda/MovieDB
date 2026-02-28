@@ -283,7 +283,7 @@ const MovieDatabase: React.FC = () => {
 
         {/* Movies Table */}
         <div className="bg-gray-900/30 rounded-2xl overflow-hidden mb-8">
-          <div className="overflow-x-auto">
+          <div className="overflow-x-auto table-scrollbar">
             <table className="w-full">
               <thead>
                 <tr className="bg-gray-900/50">

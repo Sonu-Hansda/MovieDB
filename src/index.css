@@ -5,6 +5,7 @@ body {
   background-color: black;
 }
 
+/* Vertical scrollbar for body */
 body::-webkit-scrollbar{
   width:8px;
 }
@@ -14,4 +15,73 @@ body::-webkit-scrollbar-track{
 }
 body::-webkit-scrollbar-thumb{
   background: rgb(208, 35, 35);
+}
+
+.movie-list-scrollbar::-webkit-scrollbar {
+  height: 8px;
+}
+
+.movie-list-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+.movie-list-scrollbar::-webkit-scrollbar-thumb {
+  background: rgb(208, 35, 35);
+  border-radius: 4px;
+}
+
+.movie-list-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgb(230, 60, 60);
+}
+
+.horizontal-scrollbar::-webkit-scrollbar {
+  height: 8px;
+}
+
+.horizontal-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+.horizontal-scrollbar::-webkit-scrollbar-thumb {
+  background: rgb(208, 35, 35);
+  border-radius: 4px;
+}
+
+.horizontal-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgb(230, 60, 60);
+}
+
+.table-scrollbar::-webkit-scrollbar {
+  height: 6px;
+}
+
+.table-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 3px;
+}
+
+.table-scrollbar::-webkit-scrollbar-thumb {
+  background: rgb(208, 35, 35);
+  border-radius: 3px;
+}
+
+.table-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgb(230, 60, 60);
+}
+
+.movie-list-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(208, 35, 35) rgba(255, 255, 255, 0.1);
+}
+
+.horizontal-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(208, 35, 35) rgba(255, 255, 255, 0.1);
+}
+
+.table-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(208, 35, 35) rgba(255, 255, 255, 0.05);
 }
